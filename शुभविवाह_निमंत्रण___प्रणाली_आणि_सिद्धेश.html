@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4a0a18">
+  <title>शुभविवाह निमंत्रण | प्रणाली आणि सिद्धेश</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Tiro+Devanagari+Marathi:ital@0;1&display=swap');
+
+    :root {
+      /* Royal Crimson Maroon & Imperial Champagne Gold Palette (Zero Green) */
+      --garnet-abyss: #24040b;
+      --garnet-deep: #380712;
+      --crimson-royal: #4a0a18;
+      --crimson-velvet: #630f22;
+      --crimson-ruby: #851630;
+      --rose-wine: #a32443;
+      --gold: #d4af37;
+      --gold-foil: #f5e1a4;
+      --gold-luminous: #fcf3d4;
+      --gold-burnished: #9e7818;
+      --ivory: #fcf8f0;
+      --silk-cream: #f4ebe0;
+      --plaque-ivory: #f6ead4;
+      --ink: #2b060f;
+      --muted: #6e3745;
+      --marathi-display: 'Tiro Devanagari Marathi', 'Noto Serif Devanagari', Georgia, serif;
+      --marathi-serif: 'Noto Serif Devanagari', 'Tiro Devanagari Marathi', Georgia, serif;
+      --latin-serif: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-snap-type: y proximity;
+    }
+
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 50% 0%, #5c0e20 0%, #24040b 100%);
+      color: var(--ink);
+      font-family: var(--marathi-serif);
+      overflow-x: hidden;
+      line-height: 1.72;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .page {
+      max-width: 540px;
+      margin: 0 auto;
+      overflow-x: hidden;
+      background: linear-gradient(180deg, var(--ivory) 0%, var(--silk-cream) 52%, var(--ivory) 100%);
+      box-shadow: 0 0 90px rgba(18, 2, 6, 0.9);
+      position: relative;
+    }
+
+    section {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      scroll-snap-align: start;
+      padding: 54px 20px 44px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-family: var(--marathi-serif);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.9px;
+      color: var(--crimson-ruby);
+    }
+
+    .section-title {
+      font-family: var(--marathi-display);
+      font-weight: 400;
+      font-size: clamp(31px, 7.8vw, 42px);
+      line-height: 1.24;
+      color: var(--crimson-royal);
+      margin: 6px 0 8px;
+    }
+
+    .sub {
+      font-family: var(--marathi-serif);
+      font-size: 15px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .gold-line {
+      width: 112px;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, var(--gold), var(--rose-wine), var(--gold), transparent);
+      margin: 18px auto;
+    }
+
+    /* Ambient Floating Gold Zari Petals & Sparkles */
+    .petals-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 30;
+      overflow: hidden;
+    }
+
+    .zari-petal {
+      position: absolute;
+      top: -28px;
+      width: 11px;
+      height: 16px;
+      border-radius: 65% 35% 65% 35% / 70% 30% 70% 30%;
+      background: radial-gradient(circle at 35% 35%, #fcf3d4 0 28%, #d4af37 52%, rgba(163, 36, 67, 0.35) 100%);
+      box-shadow: 0 0 8px rgba(212, 175, 55, 0.4);
+      opacity: 0.34;
+      animation: petalDrift linear infinite;
+    }
+
+    .zari-petal.crimson-spark {
+      width: 9px;
+      height: 13px;
+      background: radial-gradient(circle at 40% 40%, #f5e1a4 0 24%, #851630 58%, rgba(74, 10, 24, 0.25) 100%);
+      opacity: 0.3;
+    }
+
+    @keyframes petalDrift {
+      0% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+      }
+      50% {
+        transform: translate3d(36px, 52vh, 0) rotate(190deg);
+      }
+      100% {
+        transform: translate3d(-12px, 108vh, 0) rotate(390deg);
+      }
+    }
+
+    /* Corner Royal Filigree Motifs */
+    .corner-motif {
+      position: absolute;
+      width: 58px;
+      height: 58px;
+      opacity: 0.42;
+      pointer-events: none;
+    }
+
+    .corner-motif::before,
+    .corner-motif::after {
+      content: "❖";
+      position: absolute;
+      color: var(--gold);
+      font-size: 34px;
+      line-height: 1;
+    }
+
+    .corner-motif::after {
+      content: "✦";
+      font-size: 16px;
+      color: var(--crimson-ruby);
+      left: 19px;
+      top: 19px;
+    }
+
+    .tl { top: 12px; left: 10px; }
+    .tr { top: 12px; right: 10px; transform: rotate(90deg); }
+    .bl { bottom: 12px; left: 10px; transform: rotate(180deg); }
+    .br { bottom: 12px; right: 10px; transform: rotate(270deg); }
+
+    /* ============================================================
+       1. FRONT PAGE (#cover): FULL-BLEED EMBOSSED CRIMSON VELVET
+          GATEFOLD DOORS & SCALLOPED IVORY-GOLD PLAQUE CLASP
+       ============================================================ */
+    #cover {
+      position: relative;
+      min-height: 100svh;
+      padding: 0;
+      overflow: hidden;
+      background: linear-gradient(180deg, var(--ivory) 0%, var(--silk-cream) 100%);
+      perspective: 1800px;
+    }
+
+    /* Inner Sacred Sanctuary Revealed When the Gatefold Doors Swing Open */
+    .cover-sanctuary {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      min-height: 100svh;
+      padding: 40px 26px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 42%, rgba(212, 175, 55, 0.16) 0%, transparent 66%),
+        linear-gradient(180deg, var(--ivory) 0%, var(--silk-cream) 100%);
+    }
+
+    .sanctuary-frame {
+      position: absolute;
+      inset: 18px;
+      border: 1.5px solid var(--gold);
+      border-radius: 22px;
+      pointer-events: none;
+    }
+
+    .sanctuary-frame::after {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(133, 22, 48, 0.35);
+      border-radius: 17px;
+    }
+
+    .sanctuary-shree {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--crimson-ruby);
+      margin-bottom: 4px;
+    }
+
+    .sanctuary-subtitle {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      color: var(--gold-burnished);
+      margin-bottom: 6px;
+    }
+
+    .sanctuary-names {
+      font-family: var(--marathi-display);
+      font-size: clamp(32px, 8.2vw, 42px);
+      line-height: 1.24;
+      color: var(--crimson-royal);
+      margin: 4px 0 18px;
+    }
+
+    .sanctuary-events-btn {
+      position: relative;
+      z-index: 5;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gold);
+      background: linear-gradient(135deg, var(--crimson-ruby), var(--crimson-royal));
+      color: var(--gold-luminous);
+      font-family: var(--marathi-serif);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(74, 10, 24, 0.3);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    }
+
+    .sanctuary-events-btn:hover,
+    .sanctuary-events-btn:focus-visible {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+      box-shadow: 0 14px 28px rgba(74, 10, 24, 0.38);
+    }
+
+    /* Sequential Next-Section Navigation Pill Buttons */
+    .seq-nav-btn {
+      position: relative;
+      z-index: 5;
+      margin-top: 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gold);
+      background: linear-gradient(135deg, var(--crimson-ruby), var(--crimson-royal));
+      color: var(--gold-luminous);
+      font-family: var(--marathi-serif);
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      cursor: pointer;
+      box-shadow: 0 10px 22px rgba(74, 10, 24, 0.26);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    }
+
+    .seq-nav-btn:hover,
+    .seq-nav-btn:focus-visible {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+      box-shadow: 0 14px 26px rgba(74, 10, 24, 0.34);
+    }
+
+    .seq-nav-btn.on-dark {
+      margin-top: 14px;
+      background: linear-gradient(135deg, rgba(245, 225, 164, 0.18), rgba(163, 36, 67, 0.36));
+      border-color: var(--gold-foil);
+      color: var(--gold-luminous);
+      box-shadow: 0 10px 24px rgba(18, 2, 6, 0.45);
+    }
+
+    .seq-nav-btn.on-dark:hover,
+    .seq-nav-btn.on-dark:focus-visible {
+      background: var(--gold-foil);
+      color: var(--garnet-abyss);
+    }
+
+    .top-nav-btn {
+      margin-top: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(245, 225, 164, 0.55);
+      background: rgba(245, 225, 164, 0.12);
+      color: var(--gold-foil);
+      font-family: var(--marathi-serif);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .top-nav-btn:hover,
+    .top-nav-btn:focus-visible {
+      background: var(--gold-foil);
+      color: var(--garnet-abyss);
+      transform: translateY(-1px);
+    }
+
+    /* Full-Bleed Twin Gatefold Doors Container */
+    .gatefold-stage {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      display: flex;
+      transform-style: preserve-3d;
+      pointer-events: none;
+    }
+
+    .gatefold-door {
+      position: relative;
+      width: 50%;
+      height: 100%;
+      overflow: hidden;
+      transition: transform 1.45s cubic-bezier(0.22, 0.85, 0.24, 1);
+      will-change: transform;
+      /* Rich Royal Crimson Velvet / Textured Silk Base */
+      background-color: #4a0a18;
+      background-image:
+        radial-gradient(ellipse at 30% 22%, rgba(163, 36, 67, 0.42) 0%, transparent 55%),
+        radial-gradient(ellipse at 75% 78%, rgba(36, 4, 11, 0.65) 0%, transparent 60%),
+        repeating-linear-gradient(125deg, rgba(245, 225, 164, 0.025) 0px, rgba(245, 225, 164, 0.025) 1px, transparent 1px, transparent 5px),
+        repeating-linear-gradient(35deg, rgba(0, 0, 0, 0.08) 0px, rgba(0, 0, 0, 0.08) 1px, transparent 1px, transparent 4px),
+        linear-gradient(175deg, #5a0d1f 0%, #440815 48%, #2e050e 100%);
+    }
+
+    .gatefold-door.left {
+      transform-origin: left center;
+      box-shadow: inset -12px 0 26px rgba(20, 2, 6, 0.58);
+    }
+
+    .gatefold-door.right {
+      transform-origin: right center;
+      background-image:
+        radial-gradient(ellipse at 70% 24%, rgba(163, 36, 67, 0.42) 0%, transparent 55%),
+        radial-gradient(ellipse at 25% 78%, rgba(36, 4, 11, 0.65) 0%, transparent 60%),
+        repeating-linear-gradient(125deg, rgba(245, 225, 164, 0.025) 0px, rgba(245, 225, 164, 0.025) 1px, transparent 1px, transparent 5px),
+        repeating-linear-gradient(35deg, rgba(0, 0, 0, 0.08) 0px, rgba(0, 0, 0, 0.08) 1px, transparent 1px, transparent 4px),
+        linear-gradient(185deg, #5a0d1f 0%, #440815 48%, #2e050e 100%);
+      box-shadow: inset 12px 0 26px rgba(20, 2, 6, 0.58);
+    }
+
+    /* Metallic Champagne-Gold Edge Trim & Piping Along the Center Seam (Matching Reference) */
+    .gatefold-door.left::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: 4.5px;
+      background: linear-gradient(90deg, #8c6614 0%, #f5e1a4 45%, #d4af37 80%, #24040b 100%);
+      box-shadow: -2px 0 8px rgba(0, 0, 0, 0.55);
+      z-index: 3;
+    }
+
+    .gatefold-door.right::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 4.5px;
+      background: linear-gradient(270deg, #8c6614 0%, #f5e1a4 45%, #d4af37 80%, #24040b 100%);
+      box-shadow: 2px 0 8px rgba(0, 0, 0, 0.55);
+      z-index: 3;
+    }
+
+    /* Full-Height Embossed 3D Botanical Foliage SVG Overlay on Each Door */
+    .door-emboss-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      z-index: 2;
+    }
+
+    #cover.opened .gatefold-door.left {
+      transform: rotateY(-112deg);
+    }
+
+    #cover.opened .gatefold-door.right {
+      transform: rotateY(112deg);
+    }
+
+    /* Subtle Top Header & Bottom Couple Signature Over the Embossed Doors */
+    .cover-top-whisper {
+      position: absolute;
+      top: max(22px, env(safe-area-inset-top, 22px));
+      left: 0;
+      right: 0;
+      z-index: 6;
+      text-align: center;
+      pointer-events: none;
+      transition: opacity 0.45s ease;
+    }
+
+    .cover-top-whisper span {
+      display: inline-block;
+      padding: 5px 16px;
+      border-radius: 999px;
+      background: rgba(36, 4, 11, 0.55);
+      border: 1px solid rgba(245, 225, 164, 0.42);
+      backdrop-filter: blur(4px);
+      font-family: var(--marathi-serif);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.7px;
+      color: var(--gold-foil);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    }
+
+    .cover-bottom-signature {
+      position: absolute;
+      bottom: max(24px, env(safe-area-inset-bottom, 24px));
+      left: 0;
+      right: 0;
+      z-index: 6;
+      text-align: center;
+      pointer-events: none;
+      transition: opacity 0.45s ease;
+    }
+
+    .cover-bottom-card {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 8px 22px 10px;
+      border-radius: 999px;
+      background: rgba(36, 4, 11, 0.62);
+      border: 1px solid rgba(245, 225, 164, 0.45);
+      backdrop-filter: blur(4px);
+      box-shadow: 0 10px 26px rgba(15, 2, 5, 0.55);
+    }
+
+    .cover-bottom-sub {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      color: var(--gold-foil);
+    }
+
+    .cover-bottom-names {
+      font-family: var(--marathi-display);
+      font-size: clamp(22px, 6vw, 28px);
+      line-height: 1.25;
+      background: linear-gradient(180deg, #ffffff 0%, var(--gold-foil) 55%, var(--gold) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    #cover.opened .cover-top-whisper,
+    #cover.opened .cover-bottom-signature {
+      opacity: 0;
+    }
+
+    /* Center Ornate Scalloped Baroque Ivory-Gold Plaque Medallion (Matching Reference) */
+    .clasp-mount {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 8;
+      display: grid;
+      place-items: center;
+      transition: opacity 0.5s ease 0.35s, transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    #cover.opened .clasp-mount {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(1.16);
+      pointer-events: none;
+    }
+
+    .clasp-ripple {
+      position: absolute;
+      width: 170px;
+      height: 196px;
+      border-radius: 44%;
+      border: 2px solid var(--gold-foil);
+      box-shadow: 0 0 28px rgba(245, 225, 164, 0.85), 0 0 48px rgba(163, 36, 67, 0.75);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .clasp-btn.unlatching .clasp-ripple {
+      animation: claspGlowBurst 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes claspGlowBurst {
+      0% {
+        transform: scale(0.88);
+        opacity: 1;
+      }
+      100% {
+        transform: scale(1.65);
+        opacity: 0;
+      }
+    }
+
+    .clasp-btn {
+      position: relative;
+      width: clamp(174px, 46vw, 206px);
+      height: clamp(202px, 53vw, 238px);
+      border: 0;
+      padding: 0;
+      background: transparent;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      outline: none;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+      animation: plaqueBreathe 3.4s ease-in-out infinite;
+    }
+
+    @keyframes plaqueBreathe {
+      0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 16px 28px rgba(16, 2, 5, 0.78));
+      }
+      50% {
+        transform: scale(1.028);
+        filter: drop-shadow(0 20px 34px rgba(16, 2, 5, 0.86)) drop-shadow(0 0 18px rgba(245, 225, 164, 0.35));
+      }
+    }
+
+    .clasp-btn:hover,
+    .clasp-btn:focus-visible {
+      animation: none;
+      transform: scale(1.05);
+      filter: drop-shadow(0 22px 36px rgba(16, 2, 5, 0.9)) drop-shadow(0 0 24px rgba(245, 225, 164, 0.55));
+    }
+
+    .clasp-btn:active {
+      transform: scale(0.96);
+    }
+
+    .clasp-btn.unlatching {
+      animation: none;
+      transform: scale(1.08);
+    }
+
+    .clasp-plaque-svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .plaque-heart-pulse {
+      transform-origin: 100px 88px;
+      animation: heartBeat 2.2s ease-in-out infinite;
+    }
+
+    @keyframes heartBeat {
+      0%, 100% { transform: scale(1); }
+      28% { transform: scale(1.15); }
+      56% { transform: scale(0.97); }
+    }
+
+    /* ============================================================
+       2. SECTION 1: सस्नेह निमंत्रण (#intro)
+       ============================================================ */
+    #intro {
+      background: linear-gradient(180deg, var(--ivory) 0%, var(--silk-cream) 100%);
+    }
+
+    .om-header {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--marathi-serif);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--crimson-royal);
+      margin-bottom: 4px;
+    }
+
+    .couple-arch {
+      width: 100%;
+      max-width: 452px;
+      margin: 14px auto 0;
+      padding: 44px 22px 34px;
+      position: relative;
+      border: 1.5px solid var(--gold);
+      border-radius: 200px 200px 20px 20px;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(163, 36, 67, 0.08) 0%, transparent 55%),
+        linear-gradient(180deg, #ffffff 0%, var(--silk-cream) 100%);
+      box-shadow: 0 18px 44px rgba(74, 10, 24, 0.1);
+    }
+
+    .couple-arch::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(133, 22, 48, 0.38);
+      border-radius: 192px 192px 14px 14px;
+      pointer-events: none;
+    }
+
+    .arch-lotus-crest {
+      width: 64px;
+      height: 38px;
+      margin: -18px auto 8px;
+      display: block;
+    }
+
+    .intro-lead {
+      font-family: var(--marathi-serif);
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+
+    .honorific {
+      display: block;
+      font-family: var(--marathi-serif);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--crimson-ruby);
+      margin-bottom: 2px;
+    }
+
+    .name {
+      font-family: var(--marathi-display);
+      font-weight: 400;
+      font-size: clamp(36px, 9.5vw, 48px);
+      line-height: 1.18;
+      color: var(--crimson-royal);
+      margin: 2px 0 8px;
+    }
+
+    .amp-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      background: linear-gradient(135deg, var(--crimson-royal), var(--crimson-ruby));
+      color: var(--gold-foil);
+      font-family: var(--marathi-serif);
+      font-size: 13.5px;
+      font-weight: 600;
+      margin: 4px 0 10px;
+      box-shadow: 0 4px 14px rgba(74, 10, 24, 0.24);
+    }
+
+    .invite-copy {
+      font-family: var(--marathi-serif);
+      font-size: 15px;
+      line-height: 1.78;
+      max-width: 375px;
+      margin: 0 auto;
+      color: var(--ink);
+    }
+
+    /* ============================================================
+       3. SECTION 2: मंगल तिथी — INTERACTIVE PULL SCROLL (#reveal)
+       ============================================================ */
+    #reveal {
+      background: var(--silk-cream);
+    }
+
+    .scroll-stage {
+      width: 100%;
+      max-width: 445px;
+      margin: 22px auto 0;
+      position: relative;
+      padding: 10px 8px 16px;
+    }
+
+    .scroll-paper {
+      height: 82px;
+      overflow: hidden;
+      position: relative;
+      border-radius: 12px;
+      background: linear-gradient(90deg, #e7d8bb, #fcf6e8 14%, #fffef9 50%, #f0e3c6 86%, #d9c59e);
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 14px 32px rgba(74, 10, 24, 0.13);
+      transition: height 1.2s cubic-bezier(0.22, 0.78, 0.2, 1);
+      padding: 22px 18px;
+    }
+
+    .scroll-paper::before,
+    .scroll-paper::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 13px;
+      background: linear-gradient(var(--crimson-royal), var(--gold-foil), var(--crimson-ruby));
+      border-radius: 50%;
+      z-index: 2;
+    }
+
+    .scroll-paper::before { top: -6px; }
+    .scroll-paper::after { bottom: -6px; }
+
+    .scroll-paper.revealed {
+      height: 310px;
+    }
+
+    .scroll-content {
+      opacity: 0;
+      transform: translateY(-6px);
+      transition: opacity 0.7s ease 0.3s, transform 0.7s ease 0.3s;
+    }
+
+    .scroll-paper.revealed .scroll-content {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .scroll-date {
+      font-family: var(--marathi-display);
+      font-size: clamp(24px, 6.5vw, 31px);
+      color: var(--crimson-royal);
+      margin: 8px 0 6px;
+    }
+
+    .scroll-detail {
+      font-family: var(--marathi-serif);
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink);
+    }
+
+    .tassel-hit {
+      position: relative;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      border: 0;
+      background: none;
+      color: var(--gold);
+      cursor: grab;
+      padding: 4px 26px 6px;
+      touch-action: none;
+      z-index: 4;
+      transition: transform 0.25s ease;
+    }
+
+    .tassel-hit:active {
+      cursor: grabbing;
+    }
+
+    .tassel-knob {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      background: radial-gradient(circle at 45% 40%, #f5e1a4 0 24%, #851630 30% 64%, #380712 68% 100%);
+      box-shadow: 0 3px 10px rgba(74, 10, 24, 0.35);
+    }
+
+    .tassel-thread {
+      height: 28px;
+      width: 2.5px;
+      background: linear-gradient(180deg, var(--gold-burnished), var(--crimson-ruby));
+    }
+
+    .tassel-fringe {
+      width: 22px;
+      height: 36px;
+      background: repeating-linear-gradient(90deg, var(--crimson-royal) 0 2px, var(--gold) 2px 4px, var(--rose-wine) 4px 6px);
+      clip-path: polygon(0 0, 100% 0, 86% 100%, 70% 76%, 55% 100%, 40% 76%, 24% 100%, 10% 76%);
+    }
+
+    .drag-note {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--crimson-ruby);
+      margin-top: 4px;
+    }
+
+    /* ============================================================
+       4. SECTION 3: शुभ मुहूर्ताची उलटगणती (#countdown)
+       ============================================================ */
+    #countdown {
+      background: radial-gradient(circle at 50% 35%, var(--crimson-velvet) 0%, var(--crimson-royal) 52%, var(--garnet-abyss) 100%);
+      color: var(--gold-luminous);
+    }
+
+    .light-title {
+      color: var(--gold-luminous);
+    }
+
+    .count-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 9px;
+      width: 100%;
+      max-width: 430px;
+      margin: 24px auto 28px;
+    }
+
+    .count-box {
+      border: 1px solid rgba(245, 225, 164, 0.58);
+      border-radius: 14px;
+      padding: 15px 4px;
+      background: linear-gradient(180deg, rgba(163, 36, 67, 0.22), rgba(36, 4, 11, 0.52));
+      backdrop-filter: blur(4px);
+    }
+
+    .count-num {
+      font-family: var(--marathi-serif);
+      font-weight: 700;
+      font-size: clamp(25px, 6.6vw, 35px);
+      line-height: 1.15;
+      display: block;
+      color: var(--gold-foil);
+      margin-bottom: 4px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .count-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: rgba(252, 243, 212, 0.92);
+    }
+
+    .gold-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1.5px solid var(--gold-foil);
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(163, 36, 67, 0.4), rgba(212, 175, 55, 0.26));
+      color: var(--gold-luminous);
+      padding: 13px 26px;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease;
+    }
+
+    .gold-btn:hover,
+    .gold-btn:focus-visible {
+      background: var(--gold-foil);
+      color: var(--garnet-abyss);
+      transform: translateY(-1px);
+    }
+
+    /* ============================================================
+       5. SECTION 4: विवाह सोहळे (#festivities)
+       ============================================================ */
+    #festivities {
+      background: linear-gradient(180deg, var(--ivory) 0%, var(--silk-cream) 100%);
+    }
+
+    .events-stack {
+      width: 100%;
+      max-width: 465px;
+      margin: 22px auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .event-card {
+      width: 100%;
+      border: 1.5px solid var(--gold);
+      border-radius: 20px;
+      background: linear-gradient(160deg, #ffffff 0%, var(--silk-cream) 100%);
+      padding: 26px 20px 24px;
+      position: relative;
+      box-shadow: 0 14px 32px rgba(74, 10, 24, 0.09);
+      text-align: center;
+    }
+
+    .event-card::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(163, 36, 67, 0.35);
+      border-radius: 14px;
+      pointer-events: none;
+    }
+
+    .event-card.haldi-card {
+      border-top: 5px solid #e09f1f;
+    }
+
+    .event-card.wedding-card {
+      border-top: 5px solid var(--crimson-ruby);
+    }
+
+    .event-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: rgba(133, 22, 48, 0.1);
+      color: var(--crimson-royal);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .event-title {
+      font-family: var(--marathi-display);
+      font-weight: 400;
+      font-size: clamp(26px, 7vw, 34px);
+      line-height: 1.22;
+      color: var(--crimson-royal);
+      margin: 4px 0 12px;
+    }
+
+    .event-datetime {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 10px;
+      background: rgba(212, 175, 55, 0.18);
+      font-family: var(--marathi-serif);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--garnet-abyss);
+      margin-bottom: 12px;
+    }
+
+    .event-venue {
+      font-family: var(--marathi-serif);
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--ink);
+      max-width: 380px;
+      margin: 0 auto 16px;
+    }
+
+    .card-actions {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 14px;
+      border-top: 1px dashed rgba(212, 175, 55, 0.78);
+    }
+
+    .loc-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--crimson-ruby), var(--crimson-royal));
+      color: #ffffff;
+      border: 1px solid var(--crimson-ruby);
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      box-shadow: 0 6px 16px rgba(74, 10, 24, 0.28);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .loc-btn.crimson-btn {
+      background: linear-gradient(135deg, var(--crimson-velvet), var(--garnet-deep));
+      border-color: var(--gold-burnished);
+      box-shadow: 0 6px 16px rgba(56, 7, 18, 0.32);
+    }
+
+    .loc-btn:hover,
+    .loc-btn:focus-visible {
+      transform: translateY(-1px);
+      filter: brightness(1.08);
+    }
+
+    .copy-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 15px;
+      border-radius: 999px;
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid rgba(133, 22, 48, 0.42);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      background: rgba(212, 175, 55, 0.16);
+    }
+
+    footer {
+      text-align: center;
+      background: linear-gradient(180deg, var(--crimson-royal) 0%, var(--garnet-abyss) 100%);
+      color: var(--gold-luminous);
+      padding: 32px 20px;
+      font-family: var(--marathi-serif);
+      font-size: 15.5px;
+      border-top: 2px solid var(--gold);
+    }
+
+    footer small {
+      display: block;
+      font-family: var(--marathi-serif);
+      font-size: 13px;
+      font-weight: 500;
+      margin-top: 6px;
+      color: rgba(252, 243, 212, 0.88);
+    }
+
+    @media (min-width: 650px) {
+      section {
+        padding: 68px 32px;
+      }
+    }
+
+    @media (max-height: 700px) {
+      section {
+        padding-top: 38px;
+        padding-bottom: 28px;
+      }
+      #cover {
+        padding: 0;
+      }
+      .couple-arch {
+        padding-top: 34px;
+        padding-bottom: 24px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="petals-layer" id="petalsLayer" aria-hidden="true"></div>
+
+  <main class="page">
+    <!-- १. पहिले पान: उभ्या सुवर्ण किनारीचे किरमिजी वेल्वेट द्वार व नक्षीदार हस्तिदंती पदक -->
+    <section id="cover">
+      <!-- द्वार उघडल्यानंतर दिसणारे आतील मंगल अंगण -->
+      <div class="cover-sanctuary">
+        <div class="sanctuary-frame"></div>
+        <div class="sanctuary-shree">॥ श्री गणेशाय नमः ॥</div>
+        <div class="sanctuary-subtitle">सस्नेह निमंत्रण</div>
+        <div class="sanctuary-names">प्रणाली &hearts; सिद्धेश</div>
+        <button class="sanctuary-events-btn" data-scroll-target="#intro" type="button">
+          <span>सस्नेह निमंत्रण पहा &#x2193;</span>
+        </button>
+      </div>
+
+      <!-- पूर्ण उंचीचे उजवे आणि डावे किरमिजी वेल्वेट द्वार (Embossed Botanical Leaf Reliefs) -->
+      <div class="gatefold-stage" aria-hidden="true">
+        <!-- डावे द्वार -->
+        <div class="gatefold-door left">
+          <svg class="door-emboss-svg" viewBox="0 0 220 840" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <!-- 3D Embossed Crimson Relief Filter -->
+              <filter id="velvetEmbossL" x="-15%" y="-15%" width="130%" height="130%">
+                <feDropShadow dx="1.5" dy="2.5" stdDeviation="2" flood-color="#1b0208" flood-opacity="0.72" />
+                <feDropShadow dx="-1" dy="-1" stdDeviation="1.2" flood-color="#b53354" flood-opacity="0.45" />
+              </filter>
+              <linearGradient id="embossLeafGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#871933" />
+                <stop offset="55%" stop-color="#580c1e" />
+                <stop offset="100%" stop-color="#360611" />
+              </linearGradient>
+              <g id="botanicalSprig">
+                <path d="M0,0 Q26,-34 62,-62" fill="none" stroke="#9e2441" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M14,-15 C8,-30 20,-42 32,-34 C28,-22 20,-16 14,-15 Z" fill="url(#embossLeafGradL)" stroke="#b33453" stroke-width="0.6" />
+                <path d="M22,-22 C36,-24 46,-14 38,-4 C28,-8 23,-14 22,-22 Z" fill="url(#embossLeafGradL)" stroke="#b33453" stroke-width="0.6" />
+                <path d="M34,-34 C28,-50 40,-62 52,-54 C48,-42 40,-36 34,-34 Z" fill="url(#embossLeafGradL)" stroke="#b33453" stroke-width="0.6" />
+                <path d="M42,-42 C56,-44 66,-34 58,-24 C48,-28 43,-34 42,-42 Z" fill="url(#embossLeafGradL)" stroke="#b33453" stroke-width="0.6" />
+                <path d="M56,-56 C62,-70 76,-74 78,-62 C70,-54 62,-54 56,-56 Z" fill="url(#embossLeafGradL)" stroke="#d4af37" stroke-opacity="0.35" stroke-width="0.6" />
+              </g>
+            </defs>
+
+            <g filter="url(#velvetEmbossL)">
+              <use href="#botanicalSprig" transform="translate(18, 95) rotate(18) scale(1.15)" />
+              <use href="#botanicalSprig" transform="translate(155, 65) rotate(135) scale(1.05)" />
+              <use href="#botanicalSprig" transform="translate(10, 250) rotate(-12) scale(1.2)" />
+              <use href="#botanicalSprig" transform="translate(185, 220) rotate(160) scale(0.95)" />
+              <use href="#botanicalSprig" transform="translate(24, 430) rotate(24) scale(1.1)" />
+              <use href="#botanicalSprig" transform="translate(14, 600) rotate(-18) scale(1.25)" />
+              <use href="#botanicalSprig" transform="translate(190, 560) rotate(148) scale(1.1)" />
+              <use href="#botanicalSprig" transform="translate(42, 760) rotate(12) scale(1.15)" />
+              <use href="#botanicalSprig" transform="translate(175, 790) rotate(-140) scale(1.05)" />
+            </g>
+          </svg>
+        </div>
+
+        <!-- उजवे द्वार -->
+        <div class="gatefold-door right">
+          <svg class="door-emboss-svg" viewBox="0 0 220 840" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <filter id="velvetEmbossR" x="-15%" y="-15%" width="130%" height="130%">
+                <feDropShadow dx="1.5" dy="2.5" stdDeviation="2" flood-color="#1b0208" flood-opacity="0.72" />
+                <feDropShadow dx="-1" dy="-1" stdDeviation="1.2" flood-color="#b53354" flood-opacity="0.45" />
+              </filter>
+              <linearGradient id="embossLeafGradR" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#871933" />
+                <stop offset="55%" stop-color="#580c1e" />
+                <stop offset="100%" stop-color="#360611" />
+              </linearGradient>
+              <g id="botanicalSprigR">
+                <path d="M0,0 Q26,-34 62,-62" fill="none" stroke="#9e2441" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M14,-15 C8,-30 20,-42 32,-34 C28,-22 20,-16 14,-15 Z" fill="url(#embossLeafGradR)" stroke="#b33453" stroke-width="0.6" />
+                <path d="M22,-22 C36,-24 46,-14 38,-4 C28,-8 23,-14 22,-22 Z" fill="url(#embossLeafGradR)" stroke="#b33453" stroke-width="0.6" />
+                <path d="M34,-34 C28,-50 40,-62 52,-54 C48,-42 40,-36 34,-34 Z" fill="url(#embossLeafGradR)" stroke="#b33453" stroke-width="0.6" />
+                <path d="M42,-42 C56,-44 66,-34 58,-24 C48,-28 43,-34 42,-42 Z" fill="url(#embossLeafGradR)" stroke="#b33453" stroke-width="0.6" />
+                <path d="M56,-56 C62,-70 76,-74 78,-62 C70,-54 62,-54 56,-56 Z" fill="url(#embossLeafGradR)" stroke="#d4af37" stroke-opacity="0.35" stroke-width="0.6" />
+              </g>
+            </defs>
+
+            <g filter="url(#velvetEmbossR)">
+              <use href="#botanicalSprigR" transform="translate(205, 85) rotate(110) scale(1.15)" />
+              <use href="#botanicalSprigR" transform="translate(48, 135) rotate(-14) scale(1.05)" />
+              <use href="#botanicalSprigR" transform="translate(210, 285) rotate(145) scale(1.2)" />
+              <use href="#botanicalSprigR" transform="translate(32, 340) rotate(22) scale(0.95)" />
+              <use href="#botanicalSprigR" transform="translate(196, 470) rotate(125) scale(1.15)" />
+              <use href="#botanicalSprigR" transform="translate(28, 620) rotate(-25) scale(1.1)" />
+              <use href="#botanicalSprigR" transform="translate(204, 675) rotate(155) scale(1.2)" />
+              <use href="#botanicalSprigR" transform="translate(55, 795) rotate(15) scale(1.1)" />
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- वरचा मंगल मंत्र -->
+      <div class="cover-top-whisper">
+        <span>॥ श्री गणेशाय नमः ॥</span>
+      </div>
+
+      <!-- मध्यभागी उभ्या सुवर्ण सीमरेषेवरील नक्षीदार हस्तिदंती-सुवर्ण पदक (Scalloped Baroque Clasp) -->
+      <div class="clasp-mount">
+        <span class="clasp-ripple" aria-hidden="true"></span>
+        <button class="clasp-btn" id="claspBtn" type="button" aria-label="निमंत्रण उघडण्यासाठी पदकाला स्पर्श करा">
+          <svg class="clasp-plaque-svg" viewBox="0 0 200 232" aria-hidden="true">
+            <defs>
+              <linearGradient id="plaqueIvoryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#fdf7eb" />
+                <stop offset="50%" stop-color="#f4e4c7" />
+                <stop offset="100%" stop-color="#e3cba0" />
+              </linearGradient>
+              <linearGradient id="plaqueGoldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#fcf3d4" />
+                <stop offset="42%" stop-color="#d4af37" />
+                <stop offset="80%" stop-color="#9e7818" />
+                <stop offset="100%" stop-color="#f5e1a4" />
+              </linearGradient>
+              <linearGradient id="crimsonStemGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#851630" />
+                <stop offset="50%" stop-color="#4a0a18" />
+                <stop offset="100%" stop-color="#851630" />
+              </linearGradient>
+            </defs>
+
+            <!-- वर आणि खाली दोरीशी जोडणारी सुवर्ण कडी (Finials) -->
+            <circle cx="100" cy="11" r="6" fill="url(#plaqueGoldTrim)" stroke="#380712" stroke-width="1" />
+            <circle cx="100" cy="221" r="6" fill="url(#plaqueGoldTrim)" stroke="#380712" stroke-width="1" />
+
+            <!-- बाह्य नक्षीदार बरोक (Scalloped Baroque) हस्तिदंती-सुवर्ण आकार -->
+            <path d="M 100,16
+                     C 113,16 118,26 128,28
+                     C 142,30 156,38 158,52
+                     C 160,64 172,72 174,88
+                     C 176,102 168,110 168,116
+                     C 168,122 176,130 174,144
+                     C 172,160 160,168 158,180
+                     C 156,194 142,202 128,204
+                     C 118,206 113,216 100,216
+                     C 87,216 82,206 72,204
+                     C 58,202 44,194 42,180
+                     C 40,168 28,160 26,144
+                     C 24,130 32,122 32,116
+                     C 32,110 24,102 26,88
+                     C 28,72 40,64 42,52
+                     C 44,38 58,30 72,28
+                     C 82,26 87,16 100,16 Z"
+                  fill="url(#plaqueIvoryGrad)"
+                  stroke="url(#plaqueGoldTrim)"
+                  stroke-width="3.2" />
+
+            <!-- आतील सुवर्ण व किरमिजी दुहेरी कोरीव किनार -->
+            <path d="M 100,25
+                     C 110,25 114,33 123,35
+                     C 135,37 147,44 149,56
+                     C 151,67 161,74 163,89
+                     C 165,101 158,109 158,116
+                     C 158,123 165,131 163,143
+                     C 161,158 151,165 149,176
+                     C 147,188 135,195 123,197
+                     C 114,199 110,207 100,207
+                     C 90,207 86,199 77,197
+                     C 65,195 53,188 51,176
+                     C 49,165 39,158 37,143
+                     C 35,131 42,123 42,116
+                     C 42,109 35,101 37,89
+                     C 39,74 49,67 51,56
+                     C 53,44 65,37 77,35
+                     C 86,33 90,25 100,25 Z"
+                  fill="none"
+                  stroke="#9e7818"
+                  stroke-width="1.2"
+                  opacity="0.85" />
+
+            <!-- वरील नाजूक सुवर्ण-किरमिजी पर्ण वेल (Matching Reference Botanical Sprig) -->
+            <g transform="translate(100, 56)">
+              <line x1="0" y1="12" x2="0" y2="-16" stroke="url(#crimsonStemGrad)" stroke-width="1.4" stroke-linecap="round" />
+              <path d="M0,-16 C-4,-23 4,-23 0,-16 Z" fill="#851630" />
+              <path d="M0,-8 C-9,-14 -12,-6 -2,-4 Z" fill="#9e7818" />
+              <path d="M0,-8 C9,-14 12,-6 2,-4 Z" fill="#9e7818" />
+              <path d="M0,1 C-11,-5 -14,4 -2,6 Z" fill="#851630" />
+              <path d="M0,1 C11,-5 14,4 2,6 Z" fill="#851630" />
+            </g>
+
+            <!-- मध्यभागी राजेशाही 'P ♥ S' आद्याक्षरे -->
+            <text x="72" y="96" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-weight="700" font-size="25" fill="#4a0a18">P</text>
+            <g class="plaque-heart-pulse">
+              <path d="M100,96 C100,96 90.5,89.6 90.5,83.8 C90.5,80.6 93,78.3 96,78.3 C97.9,78.3 99.4,79.4 100,80.9 C100.6,79.4 102.1,78.3 104,78.3 C107,78.3 109.5,80.6 109.5,83.8 C109.5,89.6 100,96 100,96 Z"
+                    fill="#851630" stroke="#d4af37" stroke-width="0.9" />
+            </g>
+            <text x="128" y="96" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-weight="700" font-size="25" fill="#4a0a18">S</text>
+
+            <!-- नाजूक विभाजक रेषा व मराठी 'उघडण्यासाठी स्पर्श करा' संदेश -->
+            <line x1="56" y1="107" x2="144" y2="107" stroke="#d4af37" stroke-width="1" />
+            <text x="100" y="126" text-anchor="middle" font-family="'Noto Serif Devanagari', Georgia, serif" font-weight="700" font-size="11.5" fill="#380712">उघडण्यासाठी</text>
+            <text x="100" y="142" text-anchor="middle" font-family="'Noto Serif Devanagari', Georgia, serif" font-weight="700" font-size="11.5" fill="#851630">स्पर्श करा</text>
+            <line x1="56" y1="151" x2="144" y2="151" stroke="#d4af37" stroke-width="1" />
+
+            <!-- खालील उलट्या दिशेची नाजूक पर्ण वेल -->
+            <g transform="translate(100, 176) scale(1, -1)">
+              <line x1="0" y1="12" x2="0" y2="-16" stroke="url(#crimsonStemGrad)" stroke-width="1.4" stroke-linecap="round" />
+              <path d="M0,-16 C-4,-23 4,-23 0,-16 Z" fill="#851630" />
+              <path d="M0,-8 C-9,-14 -12,-6 -2,-4 Z" fill="#9e7818" />
+              <path d="M0,-8 C9,-14 12,-6 2,-4 Z" fill="#9e7818" />
+              <path d="M0,1 C-11,-5 -14,4 -2,6 Z" fill="#851630" />
+              <path d="M0,1 C11,-5 14,4 2,6 Z" fill="#851630" />
+            </g>
+          </svg>
+        </button>
+      </div>
+
+      <!-- तळाशी वधू-वरांची सुवर्ण नाममुद्रा -->
+      <div class="cover-bottom-signature">
+        <div class="cover-bottom-card">
+          <span class="cover-bottom-sub">शुभविवाह निमंत्रण</span>
+          <h1 class="cover-bottom-names">प्रणाली आणि सिद्धेश</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- २. सस्नेह निमंत्रण (#intro) -->
+    <section id="intro">
+      <div class="om-header">
+        <span>॥ श्री गणेशाय नमः ॥</span>
+      </div>
+      <div class="eyebrow">सस्नेह निमंत्रण</div>
+
+      <div class="couple-arch">
+        <!-- सुवर्ण-किरमिजी मंगल कमळ मुकुट चिन्ह -->
+        <svg class="arch-lotus-crest" viewBox="0 0 80 46" aria-hidden="true">
+          <path d="M40,4 C49,15 51,28 40,40 C29,28 31,15 40,4 Z" fill="#851630" stroke="#d4af37" stroke-width="1.4" />
+          <path d="M26,14 C35,18 39,28 36,39 C26,35 22,24 26,14 Z" fill="#4a0a18" stroke="#f5e1a4" stroke-width="1.1" />
+          <path d="M54,14 C45,18 41,28 44,39 C54,35 58,24 54,14 Z" fill="#4a0a18" stroke="#f5e1a4" stroke-width="1.1" />
+          <circle cx="40" cy="24" r="3.5" fill="#f5e1a4" />
+          <path d="M10,36 Q24,30 33,38 M70,36 Q56,30 47,38" fill="none" stroke="#d4af37" stroke-width="1.3" />
+        </svg>
+
+        <p class="intro-lead">परमेश्वर कृपेने व वडीलधाऱ्यांच्या शुभाशीर्वादाने</p>
+
+        <div>
+          <span class="honorific">चि. सौ. कां.</span>
+          <div class="name">प्रणाली</div>
+        </div>
+
+        <div class="amp-badge">आणि</div>
+
+        <div>
+          <span class="honorific">चि.</span>
+          <div class="name">सिद्धेश</div>
+        </div>
+
+        <div class="gold-line"></div>
+
+        <p class="invite-copy">
+          आमच्या दोन्ही परिवारांच्या शुभाशीर्वादाने, आम्ही आपल्या सहजीवनाच्या नव्या प्रवासाला सुरुवात करत आहोत. या मंगलप्रसंगी आपली उपस्थिती व शुभाशीर्वाद हीच आमच्यासाठी अनमोल भेट ठरेल.
+        </p>
+      </div>
+
+      <button class="seq-nav-btn" data-scroll-target="#reveal" type="button">
+        <span>विवाह मुहूर्त पहा &#x2193;</span>
+      </button>
+
+      <div class="corner-motif bl" aria-hidden="true"></div>
+      <div class="corner-motif br" aria-hidden="true"></div>
+    </section>
+
+    <!-- ३. विवाह मुहूर्त — INTERACTIVE PULL SCROLL (#reveal) -->
+    <section id="reveal">
+      <div class="eyebrow">आनंदाचा सुवर्ण क्षण</div>
+      <h2 class="section-title">विवाह मुहूर्त</h2>
+      <p class="sub">शुभ मुहूर्त पाहण्यासाठी सुवर्ण गोंडा खाली ओढा</p>
+
+      <div class="scroll-stage">
+        <div class="scroll-paper" id="scrollPaper">
+          <div class="scroll-content">
+            <div class="eyebrow">शुभ मुहूर्त</div>
+            <div class="scroll-date">शुक्रवार, ०४ डिसेंबर २०२६</div>
+            <div class="scroll-detail">
+              <strong>शुभ मुहूर्त: दुपारी १२:१६ वाजता</strong><br>
+              स्थळ: भानुशाली बँक्वेट हॉल,<br>
+              सेक्टर १९, ऐरोली, नवी मुंबई
+            </div>
+            <div class="gold-line"></div>
+            <div class="scroll-detail">आपल्या स्नेहपूर्ण उपस्थितीची आम्ही आतुरतेने वाट पाहत आहोत.</div>
+          </div>
+        </div>
+
+        <button class="tassel-hit" id="tassel" type="button" aria-label="शुभ मुहूर्त पाहण्यासाठी गोंडा खाली ओढा किंवा स्पर्श करा">
+          <span class="tassel-knob"></span>
+          <span class="tassel-thread"></span>
+          <span class="tassel-fringe"></span>
+        </button>
+        <div class="drag-note" id="dragNote">गोंडा खाली ओढा</div>
+      </div>
+
+      <button class="seq-nav-btn" data-scroll-target="#countdown" type="button">
+        <span>शुभ मुहूर्ताची उलटगणती पहा &#x2193;</span>
+      </button>
+    </section>
+
+    <!-- ४. शुभ मुहूर्ताची उलटगणती (#countdown) -->
+    <section id="countdown">
+      <div class="eyebrow" style="color: var(--gold-foil);">मंगल क्षणांची प्रतीक्षा</div>
+      <h2 class="section-title light-title">शुभ मुहूर्ताची उलटगणती</h2>
+
+      <div class="count-grid" aria-live="polite">
+        <div class="count-box">
+          <span class="count-num" id="days">--</span>
+          <span class="count-label">दिवस</span>
+        </div>
+        <div class="count-box">
+          <span class="count-num" id="hours">--</span>
+          <span class="count-label">तास</span>
+        </div>
+        <div class="count-box">
+          <span class="count-num" id="minutes">--</span>
+          <span class="count-label">मिनिटे</span>
+        </div>
+        <div class="count-box">
+          <span class="count-num" id="seconds">--</span>
+          <span class="count-label">सेकंद</span>
+        </div>
+      </div>
+
+      <button class="gold-btn" id="calendarBtn" type="button">&#xFF0B; कॅलेंडरमध्ये जतन करा</button>
+      <button class="seq-nav-btn on-dark" data-scroll-target="#festivities" type="button">
+        <span>विवाह सोहळे पहा &#x2193;</span>
+      </button>
+    </section>
+
+    <!-- ५. विवाह सोहळे (#festivities) -->
+    <section id="festivities">
+      <div class="eyebrow">मंगल कार्ये व विधी</div>
+      <h2 class="section-title">विवाह सोहळे</h2>
+      <p class="sub">आनंद, उत्साह आणि शुभाशीर्वादाचे क्षण</p>
+
+      <div class="events-stack">
+        <!-- कार्ड १: हळद समारंभ -->
+        <article class="event-card haldi-card">
+          <div class="event-badge">&#x1F33C; मंगलमय सोहळा</div>
+          <h3 class="event-title">हळद समारंभ</h3>
+          <div class="event-datetime">गुरुवार, ०३ डिसेंबर २०२६ &middot; सायंकाळी ७:०० वाजल्यापासून पुढे</div>
+          <div class="event-venue">
+            <strong>केशव पाडा, पी. के. रोड,</strong><br>
+            ब्रह्मा टॉवर जवळ, मुलुंड (पश्चिम), मुंबई ४०००८०
+          </div>
+          <div class="card-actions">
+            <a class="loc-btn" href="https://maps.google.com/maps/place/Brahma+Tower,+Keshav+Pada,+Mulund+West,+Mumbai,+Maharashtra+400080/data=!4m2!3m1!1s0x3be7b8f7e38dc6c1:0x5a6d6711b4bbd91e?entry=s&sa=X&ved=1t:78214&hl=en-in&ictx=111" target="_blank" rel="noopener noreferrer">
+              हळदीचे ठिकाण (Google Maps) &#x2197;
+            </a>
+            <button class="copy-btn" id="copyHaldi" type="button">पत्ता कॉपी करा</button>
+          </div>
+        </article>
+
+        <!-- कार्ड २: शुभविवाह -->
+        <article class="event-card wedding-card">
+          <div class="event-badge">&#x2728; मुख्य विवाह सोहळा</div>
+          <h3 class="event-title">शुभविवाह</h3>
+          <div class="event-datetime">शुक्रवार, ०४ डिसेंबर २०२६ &middot; शुभ मुहूर्त: दुपारी १२:१६ वाजता</div>
+          <div class="event-venue">
+            <strong>भानुशाली बँक्वेट हॉल,</strong><br>
+            सेक्टर १९, ऐरोली, नवी मुंबई
+          </div>
+          <div class="card-actions">
+            <a class="loc-btn crimson-btn" href="https://www.google.com/maps/search/?api=1&query=Bhanushali+Banquet+Halls+Sector+19+Airoli+Navi+Mumbai" target="_blank" rel="noopener noreferrer">
+              विवाह स्थळ (Google Maps) &#x2197;
+            </a>
+            <button class="copy-btn" id="copyWedding" type="button">पत्ता कॉपी करा</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="corner-motif tl" aria-hidden="true"></div>
+      <div class="corner-motif br" aria-hidden="true"></div>
+    </section>
+
+    <footer>
+      आपल्या स्नेहाची आणि शुभाशीर्वादांची सदैव प्रतीक्षा राहील.
+      <small>प्रणाली व सिद्धेश &middot; शुभविवाह</small>
+      <button class="top-nav-btn" data-scroll-target="#cover" type="button">
+        <span>वर जा &#x2191;</span>
+      </button>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const $ = (selector) => document.querySelector(selector);
+
+      // देवनागरी अंकांमध्ये रूपांतर
+      const marathiDigits = ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'];
+      function toMarathiDigits(value) {
+        return String(value).replace(/\d/g, (digit) => marathiDigits[Number(digit)]);
+      }
+
+      // १. किरमिजी वेल्वेट द्वार व नक्षीदार हस्तिदंती पदक उघडण्याचा अ‍ॅनिमेशन अनुभव
+      const coverSection = $('#cover');
+      const claspBtn = $('#claspBtn');
+      let hasEntered = false;
+
+      function enterInvitation() {
+        if (hasEntered) return;
+        hasEntered = true;
+        claspBtn.classList.add('unlatching');
+        setTimeout(() => {
+          coverSection.classList.add('opened');
+        }, 280);
+      }
+
+      claspBtn.addEventListener('click', enterInvitation);
+      claspBtn.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          enterInvitation();
+        }
+      });
+
+      // क्रमवार विभाग नेव्हिगेशन बटणे (#cover -> #intro -> #reveal -> #countdown -> #festivities -> #cover)
+      document.querySelectorAll('[data-scroll-target]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetSelector = btn.getAttribute('data-scroll-target');
+          const targetEl = targetSelector ? $(targetSelector) : null;
+          if (targetEl) {
+            targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      // २. मंगल तिथी — Pull-to-Reveal Scroll
+      const paper = $('#scrollPaper');
+      const tassel = $('#tassel');
+      const dragNote = $('#dragNote');
+      let startY = null;
+      let dragged = false;
+
+      function revealScroll() {
+        paper.classList.add('revealed');
+        tassel.style.transform = 'translateY(0)';
+        if (dragNote) {
+          dragNote.textContent = 'शुभ मुहूर्त: शुक्रवार, ०४ डिसेंबर २०२६ · दुपारी १२:१६ वाजता';
+        }
+      }
+
+      tassel.addEventListener('pointerdown', (e) => {
+        startY = e.clientY;
+        dragged = false;
+        try {
+          tassel.setPointerCapture(e.pointerId);
+        } catch (err) {
+          // Fallback if pointer capture isn't supported
+        }
+      });
+
+      tassel.addEventListener('pointermove', (e) => {
+        if (startY === null) return;
+        const delta = Math.max(0, Math.min(34, e.clientY - startY));
+        tassel.style.transform = `translateY(${delta}px)`;
+        if (delta > 16) {
+          dragged = true;
+          revealScroll();
+        }
+      });
+
+      tassel.addEventListener('pointerup', (e) => {
+        if (startY !== null) {
+          if (dragged || e.clientY - startY > 5) {
+            revealScroll();
+          } else {
+            tassel.style.transform = 'translateY(0)';
+          }
+        }
+        startY = null;
+      });
+
+      tassel.addEventListener('pointercancel', () => {
+        startY = null;
+        tassel.style.transform = 'translateY(0)';
+      });
+
+      tassel.addEventListener('click', revealScroll);
+
+      // ३. शुभ मुहूर्ताची उलटगणती (शुक्रवार, ०४ डिसेंबर २०२६, दुपारी १२:१६ IST)
+      const targetTime = new Date('2026-12-04T12:16:00+05:30').getTime();
+
+      function updateCountdown() {
+        const diff = Math.max(0, targetTime - Date.now());
+        const values = {
+          days: Math.floor(diff / 86400000),
+          hours: Math.floor((diff % 86400000) / 3600000),
+          minutes: Math.floor((diff % 3600000) / 60000),
+          seconds: Math.floor((diff % 60000) / 1000)
+        };
+        Object.entries(values).forEach(([id, val]) => {
+          const el = $('#' + id);
+          if (el) {
+            el.textContent = toMarathiDigits(String(val).padStart(2, '0'));
+          }
+        });
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // ४. कॅलेंडरमध्ये जतन करा (.ics फाइल डाउनलोड)
+      $('#calendarBtn').addEventListener('click', () => {
+        const icsContent = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Shubh Vivaah//Pranali and Siddhesh Wedding//MR',
+          'CALSCALE:GREGORIAN',
+          'BEGIN:VEVENT',
+          'UID:pranali-siddhesh-wedding-20261204@shubhvivaah.local',
+          'DTSTAMP:20261130T000000Z',
+          'DTSTART;TZID=Asia/Kolkata:20261204T121600',
+          'DTEND;TZID=Asia/Kolkata:20261204T160000',
+          'SUMMARY:शुभविवाह: प्रणाली आणि सिद्धेश',
+          'LOCATION:भानुशाली बँक्वेट हॉल, सेक्टर १९, ऐरोली, नवी मुंबई',
+          'DESCRIPTION:प्रणाली आणि सिद्धेश यांचा शुभविवाह सोहळा (शुक्रवार, ०४ डिसेंबर २०२६ · शुभ मुहूर्त: दुपारी १२:१६ वाजता).',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'Pranali-Siddhesh-Shubh-Vivaah.ics';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      });
+
+      // ५. पत्ता कॉपी करा (Clipboard API + Fallback)
+      function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+        }
+        return fallbackCopy(text);
+      }
+
+      function fallbackCopy(text) {
+        return new Promise((resolve, reject) => {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.style.position = 'fixed';
+          textarea.style.opacity = '0';
+          document.body.appendChild(textarea);
+          textarea.focus();
+          textarea.select();
+          try {
+            const ok = document.execCommand('copy');
+            document.body.removeChild(textarea);
+            ok ? resolve() : reject();
+          } catch (err) {
+            document.body.removeChild(textarea);
+            reject(err);
+          }
+        });
+      }
+
+      const addresses = [
+        ['copyHaldi', 'केशव पाडा, पी. के. रोड, ब्रह्मा टॉवर जवळ, मुलुंड (पश्चिम), मुंबई ४०००८०'],
+        ['copyWedding', 'भानुशाली बँक्वेट हॉल, सेक्टर १९, ऐरोली, नवी मुंबई']
+      ];
+
+      addresses.forEach(([btnId, addr]) => {
+        const btn = $('#' + btnId);
+        if (!btn) return;
+        btn.addEventListener('click', async () => {
+          try {
+            await copyText(addr);
+            btn.textContent = 'पत्ता कॉपी झाला \u2713';
+            setTimeout(() => {
+              btn.textContent = 'पत्ता कॉपी करा';
+            }, 1800);
+          } catch (err) {
+            btn.textContent = 'पत्ता निवडा';
+            setTimeout(() => {
+              btn.textContent = 'पत्ता कॉपी करा';
+            }, 1800);
+          }
+        });
+      });
+
+      // ६. सुवर्ण जरी व किरमिजी पाकळ्यांचा हलका वर्षाव
+      const petalsLayer = $('#petalsLayer');
+      for (let i = 0; i < 14; i++) {
+        const petal = document.createElement('i');
+        petal.className = i % 2 === 0 ? 'zari-petal' : 'zari-petal crimson-spark';
+        petal.style.left = (Math.random() * 100).toFixed(2) + '%';
+        petal.style.animationDuration = (12 + Math.random() * 11).toFixed(2) + 's';
+        petal.style.animationDelay = (-Math.random() * 16).toFixed(2) + 's';
+        petal.style.transform = `scale(${(0.65 + Math.random() * 0.65).toFixed(2)})`;
+        petalsLayer.appendChild(petal);
+      }
+    })();
+  </script>
+</body>
+</html>
